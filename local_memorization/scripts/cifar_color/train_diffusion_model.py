@@ -6,7 +6,6 @@ from local_memorization.optim.pipeline import run_full_pipeline
 #work_dir = os.environ.get("WORK")
 DATA_PATH = "./cifar10_splits/color/"
 NUM_GENERATED = 100 # number of generated samples. Increase to 4000 for full run!
-# --- Step 1: choose your local cache directory ---
 
 def load_data(args): 
     # load training data
